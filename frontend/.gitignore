@@ -1,0 +1,44 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.env
+venv/
+env/
+*.egg-info/
+.idea/
+*.sqlite3
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+target/
+out/
+
+# Visual Studio / IDE
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.swp
+*.DS_Store
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Build directories
+build/
+out/
